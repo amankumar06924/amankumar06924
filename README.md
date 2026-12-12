@@ -1,6 +1,6 @@
 # AMAN KUMAR
 
-## Current Project - 
+## Current Project - Tetris
 
 ## Notable Projects
 <!-- - [L](https://github.com/amankumar06924/L) - The AI detective engine that flags real-time LLM assistance during online interviews or Exam.-->
